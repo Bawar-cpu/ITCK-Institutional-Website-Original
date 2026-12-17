@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* د LTR لپاره اضافي سټایلونه */
+[dir="ltr"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* خپل اضافي سټایلونه دلته */
+.btn-custom {
+    @apply bg-primary text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all duration-200 font-semibold;
+}
+
+.card-custom {
+    @apply bg-white shadow-lg rounded-xl border border-gray-200 p-6;
+}
+
+.header-gradient {
+    @apply bg-gradient-to-r from-primary to-secondary;
+}
+
+/* د انیمیشنونو کلاسونه */
+.animate-float {
+    animation: float 15s infinite linear;
+}
+
+.animate-fade-up {
+    animation: fadeUp 1s forwards;
+}
+
+.animate-shake {
+    animation: shake 0.5s ease-in-out;
+}
+
+/* د dark mode لپاره اضافي سټایلونه - په جلا ډول */
+.dark .card-custom {
+    background-color: #1a252f;
+    border-color: #4b5563;
+}
+
+/* د text رنګونو لپاره اضافي سټایلونه */
+.dark .text-light {
+    color: #f8f9fa;
+}
+
+.dark .text-gray-200 {
+    color: #e5e7eb;
+}
+
+.dark .text-gray-700 {
+    color: #374151;
+}
+
+/* د body لپاره dark mode سټایلونه */
+.dark body {
+    background-color: #1a252f;
+    color: #e5e7eb;
+}
+
+/* د header لپاره dark mode سټایلونه */
+.dark header {
+    background-color: #1a252f;
+}
+
+.dark #mobileNav {
+    background-color: #1a252f;
+    border-color: #374151;
+}
+/* د dark mode لپاره اضافي سټایلونه - په جلا ډول */
+.dark .card-custom {
+    background-color: #1a252f;
+    border-color: #4b5563;
+}
+
+/* د text رنګونو لپاره اضافي سټایلونه */
+.dark .text-light {
+    color: #f8f9fa;
+}
+
+.dark .text-gray-200 {
+    color: #e5e7eb;
+}
+
+.dark .text-gray-700 {
+    color: #374151;
+}
+
+/* د body لپاره dark mode سټایلونه */
+.dark body {
+    background-color: #1a252f;
+    color: #e8ecf2;
+}
+
+/* د header لپاره dark mode سټایلونه */
+.dark header {
+    background-color: #1a252f;
+}
+
+.dark #mobileNav {
+    background-color: #1a252f;
+    border-color: #314057;
+}
